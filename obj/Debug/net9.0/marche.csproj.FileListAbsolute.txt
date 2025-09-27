@@ -1,0 +1,14 @@
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\bin\Debug\net9.0\marche.exe
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\bin\Debug\net9.0\marche.deps.json
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\bin\Debug\net9.0\marche.runtimeconfig.json
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\bin\Debug\net9.0\marche.dll
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\bin\Debug\net9.0\marche.pdb
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\obj\Debug\net9.0\marche.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\obj\Debug\net9.0\marche.AssemblyInfoInputs.cache
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\obj\Debug\net9.0\marche.AssemblyInfo.cs
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\obj\Debug\net9.0\marche.csproj.CoreCompileInputs.cache
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\obj\Debug\net9.0\marche.dll
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\obj\Debug\net9.0\refint\marche.dll
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\obj\Debug\net9.0\marche.pdb
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\obj\Debug\net9.0\marche.genruntimeconfig.cache
+C:\Users\niels\OneDrive\Documents\Bac_2_Info\POO\marche\obj\Debug\net9.0\ref\marche.dll
